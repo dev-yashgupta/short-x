@@ -18,7 +18,7 @@
 
 
 ---
-## If you go with live link
+## If you go with live link - https://gg-shortx.vercel.app
 
 ### then wait for 1 min to start backend server. | Backend will AUTO START in 1 min if you trigger a LOGIN or first try of LOGIN
 
