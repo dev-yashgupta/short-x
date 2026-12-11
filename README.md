@@ -16,6 +16,10 @@
 
 ---
 
+## If you go with live link
+
+### then wait for 1 min to start backend server. | Backend will AUTO START in 1 min if you trigger a LOGIN or first try of LOGIN
+
 ## 🏗️ Architecture Overview
 
 ### Full-Stack Technology Stack
